@@ -1,0 +1,40 @@
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# NuGet / MSBuild
+project.lock.json
+artifacts/
+TestResults/
+coverage/
+
+# Local runtime / databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runner / generated app data
+App.Runner/bin/
+App.Runner/obj/
+App.Tests/bin/
+App.Tests/obj/
+App.Core/bin/
+App.Core/obj/
